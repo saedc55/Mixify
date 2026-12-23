@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نوّع (Mixify) — جدول تمارينك الذكي بدون نت وبلا إعلانات</title>
+  <meta name="description" content="تطبيق نوّع (Mixify) للياقة البدنية: 307 تمريناً مرسوماً (101 بوزن الجسم)، 7 خطط علمية، خريطة توزيع التدريب العضلي، روليت متوازن عند انشغال الأجهزة. مجاني الأساسيات، بلا حساب، بلا إعلانات، ويعمل 100% بدون نت." />
+  <meta name="theme-color" content="#000000" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #090F0E;
+      --surface-2: #121C1A;
+      --border: #1F2E2A;
+      --ink: #E3E7E5;
+      --muted: #9DB2AA;
+      --mint: #4EEDB8;
+      --mint-ink: #00382A;
+      --amber: #FFB871;
+      --rose: #FF6B81;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(900px 500px at 50% -10%, rgba(78, 237, 184, 0.14), transparent 65%), var(--bg);
+      color: var(--ink);
+      font-family: 'IBM Plex Sans Arabic', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+    html[lang="en"] body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 24px 20px 64px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; padding-bottom: 24px; border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.15rem; }
+    .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 14px rgba(78,237,184,0.7); }
+    .lang-btn {
+      background: var(--surface-2); color: var(--ink); border: 1px solid var(--border);
+      padding: 8px 14px; border-radius: 999px; font: inherit; font-size: 0.875rem; font-weight: 600; cursor: pointer;
+    }
+    .lang-btn:hover { border-color: var(--mint); color: var(--mint); }
+    .hero { padding: 48px 0 36px; text-align: center; }
+    .badge {
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: rgba(78, 237, 184, 0.12); color: var(--mint);
+      border: 1px solid rgba(78, 237, 184, 0.35); font-size: 0.85rem; font-weight: 600; margin-bottom: 18px;
+    }
+    h1 { font-size: clamp(1.9rem, 4.4vw, 3.1rem); line-height: 1.25; font-weight: 800; margin-bottom: 16px; }
+    .lead { max-width: 680px; margin: 0 auto 28px; color: var(--muted); font-size: 1.05rem; }
+    .cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .cta-primary {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      background: var(--mint); color: var(--mint-ink); text-decoration: none;
+      padding: 14px 28px; border-radius: 14px; font-weight: 700; font-size: 1rem;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .cta-primary:hover { transform: translateY(-1px); opacity: 0.94; }
+    .stats {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px; margin: 28px 0 40px;
+    }
+    .stat {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      padding: 18px 14px; text-align: center;
+    }
+    .stat-num { font-size: 1.75rem; font-weight: 800; color: var(--mint); direction: ltr; unicode-bidi: isolate; }
+    .stat-lbl { font-size: 0.875rem; color: var(--muted); margin-top: 4px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 22px;
+    }
+    .card h2 { font-size: 1.05rem; font-weight: 700; margin-bottom: 8px; color: var(--ink); }
+    .card p { font-size: 0.925rem; color: var(--muted); }
+    footer {
+      margin-top: 52px; padding-top: 24px; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px; font-size: 0.875rem; color: var(--muted);
+    }
+    footer a { color: var(--mint); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    [data-lang="en"] { display: none; }
+    html[lang="en"] [data-lang="ar"] { display: none; }
+    html[lang="en"] [data-lang="en"] { display: revert; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <span class="dot" aria-hidden="true"></span>
+        <span data-lang="ar">نوّع · Mixify</span>
+        <span data-lang="en">Mixify · نوّع</span>
+      </div>
+      <button type="button" class="lang-btn" id="lang-toggle">English</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="badge" data-lang="ar">بلا إعلانات · بلا تسجيل دخول · 100% بدون نت</div>
+        <div class="badge" data-lang="en">No Ads · No Account · 100% Offline</div>
+
+        <h1 data-lang="ar">جدول تمارينك الذكي للجيم والبيت — سريع، واضح، وبلا تعقيد</h1>
+        <h1 data-lang="en">Your Smart Offline Gym &amp; Home Planner — Fast, Clean, Zero Friction</h1>
+
+        <p class="lead" data-lang="ar">
+          اتبع خططاً تدريبية علمية جاهزة أو ابنِ جدولك الخاص، راقب توزيع تدريبك العضلي عبر خريطة تفاعلية، واستخدم الروليت المتوازن لكسر الروتين أو إيجاد بديل فوري عند انشغال الأجهزة.
+        </p>
+        <p class="lead" data-lang="en">
+          Follow science-backed workout splits or build your own routine, visualize your training distribution on a 2D muscle heatmap, and spin Balanced Roulette whenever equipment is busy.
+        </p>
+
+        <div class="cta-row">
+          <a
+            class="cta-primary"
+            href="https://play.google.com/store/apps/details?id=com.saedcsoftware.WorkoutRoulette&amp;referrer=utm_source%3Dlanding_page%26utm_medium%3Dweb"
+            target="_blank"
+            rel="noopener"
+          >
+            <span data-lang="ar">حمّل التطبيق مجاناً من Google Play</span>
+            <span data-lang="en">Get Mixify Free on Google Play</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="stats" aria-label="Mixify numbers">
+        <div class="stat">
+          <div class="stat-num">307</div>
+          <div class="stat-lbl" data-lang="ar">تمريناً مرسوماً (101 وزن جسم)</div>
+          <div class="stat-lbl" data-lang="en">Illustrated Exercises (101 Bodyweight)</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">7</div>
+          <div class="stat-lbl" data-lang="ar">خطط جاهزة (ACSM ومنزلي وجيم)</div>
+          <div class="stat-lbl" data-lang="en">Built-in Science &amp; Gym Plans</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">15</div>
+          <div class="stat-lbl" data-lang="ar">مجموعة عضلية في الخريطة</div>
+          <div class="stat-lbl" data-lang="en">Anatomical Muscle Groups</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">0</div>
+          <div class="stat-lbl" data-lang="ar">إعلانات أو حسابات إلزامية</div>
+          <div class="stat-lbl" data-lang="en">Ads or Required Accounts</div>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <h2 data-lang="ar">خطط تدريب جاهزة ومخصصة</h2>
+          <h2 data-lang="en">Structured &amp; Custom Plans</h2>
+          <p data-lang="ar">ابدأ فوراً بخطط القوة والتضخيم (ACSM)، علوي/سفلي، أو خطة وزن الجسم للمنزل، مع صانع جداول مرن وتبديل فوري لأي تمرين.</p>
+          <p data-lang="en">Start immediately with ACSM Strength &amp; Hypertrophy, Upper/Lower, Full Body, or Bodyweight Foundation — or craft your own split with 1-tap exercise swaps.</p>
+        </article>
+
+        <article class="card">
+          <h2 data-lang="ar">خريطة توزيع التدريب العضلي</h2>
+          <h2 data-lang="en">2D Muscle Heatmap</h2>
+          <p data-lang="ar">شاهد توزيع مجموعاتك التدريبية عبر 15 مجموعة عضلية (أمام وخلف) بواجهة Material 3 Expressive تفاعلية واضحة.</p>
+          <p data-lang="en">Visualize your training distribution across 15 front and back muscle groups with a crisp, interactive Material 3 Expressive anatomy view.</p>
+        </article>
+
+        <article class="card">
+          <h2 data-lang="ar">الروليت المتوازن عند انشغال الأجهزة</h2>
+          <h2 data-lang="en">Balanced Smart Roulette</h2>
+          <p data-lang="ar">صفِّ حسب معداتك المتوفرة ودَوّر العجلة لاقتراح تمرين يراعي العضلات التي لم تتمرن مؤخراً ويكسر الملل داخل الجيم.</p>
+          <p data-lang="en">Filter by the gear you actually have and spin for weighted picks that favor rested muscles whenever a machine is taken.</p>
+        </article>
+
+        <article class="card">
+          <h2 data-lang="ar">جلسة موجّهة ومؤقت راحة و1RM</h2>
+          <h2 data-lang="en">Guided Logging, Rest Timer &amp; 1RM</h2>
+          <p data-lang="ar">سجّل أوزانك وعدّاتك بلمسة واحدة، مع مؤقت راحة تلقائي، تقدير 1RM، وشارات للأرقام القياسية الجديدة.</p>
+          <p data-lang="en">Log sets in seconds with quick steppers, automatic rest countdowns, estimated 1RM trends, and personal record tracking.</p>
+        </article>
+
+        <article class="card">
+          <h2 data-lang="ar">يعمل بالكامل بدون إنترنت</h2>
+          <h2 data-lang="en">Offline-First &amp; Private</h2>
+          <p data-lang="ar">كل جداولك وسجلاتك محفوظة على هاتفك فقط، مع خيار النسخ الاحتياطي السحابي عبر Google Drive والمزامنة مع Health Connect.</p>
+          <p data-lang="en">Your plans and workout history stay on your phone, with optional Google Drive backup and write-only Google Health Connect sync.</p>
+        </article>
+
+        <article class="card">
+          <h2 data-lang="ar">مشاركة بطاقة التمرين بلمسة</h2>
+          <h2 data-lang="en">Shareable Workout Story Cards</h2>
+          <p data-lang="ar">صدّر ملخص جلستك والعضلات المستهدفة كبطاقة ستوري أنيقة لمشاركتها مع أصدقائك على واتساب وإنستغرام.</p>
+          <p data-lang="en">Export your completed session stats and trained muscles as a clean 1080×1920 story card for WhatsApp or Instagram.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <div>
+        <span data-lang="ar">© Mixify / نوّع — الإصدار 2.11.2</span>
+        <span data-lang="en">© Mixify / نوّع — Version 2.11.2</span>
+      </div>
+      <div>
+        <a href="./privacy.html" data-lang="ar">سياسة الخصوصية</a>
+        <a href="./privacy.html" data-lang="en">Privacy Policy</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const html = document.documentElement;
+    const btn = document.getElementById('lang-toggle');
+    function setLang(lang) {
+      html.lang = lang;
+      html.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      btn.textContent = lang === 'ar' ? 'English' : 'العربية';
+    }
+    btn.addEventListener('click', () => setLang(html.lang === 'ar' ? 'en' : 'ar'));
+    if (new URLSearchParams(location.search).get('lang') === 'en') setLang('en');
+  </script>
+</body>
+</html>
